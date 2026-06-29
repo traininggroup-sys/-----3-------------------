@@ -305,16 +305,12 @@
           question: "تُعتبر وحدة التحكم من أجزاء نظام التشغيل الرئيسية:",
           options: ["صح", "خطأ"],
           answer: "خطأ",
-        },{
-  "question": "أيٌّ من أنظمة التشغيل التالية غير موجود؟",
-  "options": [
-    "Windows XP",
-    "Windows 7",
-    "Linux",
-    "Windows 97-2003"
-  ],
-  "answer": "Windows 97-2003"
-}
+        },
+        {
+          question: "أيٌّ من أنظمة التشغيل التالية غير موجود؟",
+          options: ["Windows XP", "Windows 7", "Linux", "Windows 97-2003"],
+          answer: "Windows 97-2003",
+        },
       ];
 
       let currentQuestion = 0;
@@ -341,7 +337,7 @@
           parseInt(document.getElementById("duration").value) || 10;
         timeLeft = durationInput * 60;
 
-        if (passwordInput === "1013") {
+        if (passwordInput === "222") {
           shuffleQuestions();
           document.getElementById("login-container").classList.add("hidden");
           document.getElementById("quiz").classList.remove("hidden");
@@ -352,7 +348,9 @@
           loadQuestion();
           startTimer();
         } else {
-          alert("🚫 المحاولة غير صحيحة! تأكد من كتابة كلمة السر بشكل دقيق.");
+          ```javascript
+alert("🚫 اكتب كلمة المرور بنفس الطريقة المكتوبة في جروب المشتركين، يعني بالإنجليزي مش بالعربي، وطبعًا من الشمال لليمين.\n\nولو إنت مش معانا في جروب المشتركين، يبقى مش من حقك تحل الاختبار ده. لو حابب تشترك، كلمنا وهنفعّل اشتراكك.");
+```;
         }
       }
 
